@@ -1,0 +1,411 @@
+.colap{
+    color: white;
+    
+}
+.navarrange{
+    margin-left: 100px !important;
+}
+.ourbrand{
+    background: #000000;
+    text-align: center;
+    padding: 30px 0px;
+    line-height: 50px;
+}
+h1>span{
+    font-family: 'Courier New', Courier, monospace;
+}
+.scroll{
+    width: 90%;
+    display: flex;
+    margin: 0px auto;
+    overflow-x: scroll;
+}
+.scroll::-webkit-scrollbar{
+background-color: rgb(0, 0, 0);
+    height: 5px;
+border-radius: 20px;
+margin-top: 10px;
+  }
+.scroll::-webkit-scrollbar-thumb{
+background-color: rgb(255, 255, 255);
+border-radius: 20px;
+  }
+.sitem{
+    margin-right:20px ;
+    width: 280px;
+    height: 180px;
+    background: #ffffff;
+}
+.franchise{
+    width: 100%;
+    height: auto;
+    background: #3d3a3a;
+    /* background-image: url(images/bb1bd702-431a-4f3a-a0ca-c5966a1f7985.webp); */
+    background-repeat: no-repeat;
+    background-position:right;
+    
+  background-image: linear-gradient(to right, rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('images/bb1bd702-431a-4f3a-a0ca-c5966a1f7985.webp');
+}
+.f1{
+    text-align: center;
+    color: #ffffff;
+    padding-top: 30px;
+
+}
+.f1>h1{
+    transition: transform 1.5s ease-in-out 0.1s;
+}
+.f1>h1:hover{
+/* transform: rotate(1turn); */
+/* transform: rotate3d(1, 2, 3, 360deg); */
+/* transform: rotateX(180deg); */
+/* transform: rotateY(360deg); */
+transform: rotateZ(360deg);
+}
+.branches{
+/*  
+    background-position: center;
+    background-repeat: no-repeat;
+    border: 2px solid salmon; */
+    height: auto;
+}
+.branches>h1,.branches>h2{
+    font-family:'Courier New', Courier, monospace;
+    letter-spacing: 4px;
+    word-spacing: 7px;
+    font-weight: bold;
+    transition: transform 1s ease-in-out 0.1s;
+
+}
+.branches>h1:hover{
+/* transform: rotate(1turn); */
+/* transform: rotate3d(1, 2, 3, 360deg); */
+transform: rotateX(360deg);
+/* transform: rotateY(360deg); */
+}
+/* From Uiverse.io by ryota1231 */ 
+.animated-button {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 16px 36px;
+  border: 4px solid;
+  border-color: transparent;
+  font-size: 16px;
+  background-color: ;
+  border-radius: 100px;
+  font-weight: 600;
+  color: #1f387e;
+  box-shadow: 0 0 0 2px #ffffff;
+  cursor: pointer;
+  overflow: hidden;
+  transition: all 0.6s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.animated-button svg {
+  position: absolute;
+  width: 24px;
+  fill: #1f387e;
+  z-index: 9;
+  transition: all 0.8s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.animated-button .arr-1 {
+  right: 16px;
+}
+
+.animated-button .arr-2 {
+  left: -25%;
+}
+
+.animated-button .circle {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 20px;
+  height: 20px;
+  background-color: #c5e5e4;
+  border-radius: 50%;
+  opacity: 0;
+  transition: all 0.8s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.animated-button .text {
+  position: relative;
+  z-index: 1;
+  transform: translateX(-12px);
+  transition: all 0.8s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.animated-button:hover {
+  box-shadow: 0 0 0 12px transparent;
+  color: #212121;
+  border-radius: 12px;
+}
+
+.animated-button:hover .arr-1 {
+  right: -25%;
+}
+
+.animated-button:hover .arr-2 {
+  left: 16px;
+}
+
+.animated-button:hover .text {
+  transform: translateX(12px);
+}
+
+.animated-button:hover svg {
+  fill: #1f387e;
+}
+
+.animated-button:active {
+  scale: 0.95;
+  box-shadow: 0 0 0 4px greenyellow;
+}
+
+.animated-button:hover .circle {
+  width: 220px;
+  height: 220px;
+  opacity: 1;
+}
+.footer{
+      background-repeat: no-repeat;
+    background-position:left;
+    
+  background-image: linear-gradient(to right, rgba(0, 0, 0, 0.904), rgb(0, 0, 0)), url('images/s.webp');  
+}
+/* From Uiverse.io by ArturCodeCraft */ 
+/* <reset-style> ============================ */
+a {
+  text-decoration: none;
+}
+/* <main-style> ============================ */
+.menu__link {
+  color: #fff;
+  line-height: 2;
+  position: relative;
+}
+
+.menu__link::before {
+  content: '';
+  width: 0;
+  height: 2px;
+  border-radius: 2px;
+  background-color: #fff;
+  position: absolute;
+  bottom: -.25rem;
+  right: 0;
+  transition: right .4s, width .4s, left .4s;
+}
+
+.menu__link:hover::before {
+  width: 100%;
+  left: 0;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* From Uiverse.io by david-mohseni */ 
+.wrapper {
+  display: inline-flex;
+  list-style: none;
+  height: 120px;
+  width: 100%;
+  padding-top: 40px;
+  font-family: "Poppins", sans-serif;
+  justify-content: center;
+}
+
+.wrapper .icon {
+  position: relative;
+  background: #ec0000;
+  border-radius: 50%;
+  margin: 10px;
+  width: 50px;
+  height: 50px;
+  font-size: 18px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: all 0.2s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+.wrapper .tooltip {
+  position: absolute;
+  top: 0;
+  font-size: 14px;
+  background: #fff;
+  color: #fff;
+  padding: 5px 8px;
+  border-radius: 5px;
+  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+  opacity: 0;
+  pointer-events: none;
+  transition: all 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+.wrapper .tooltip::before {
+  position: absolute;
+  content: "";
+  height: 8px;
+  width: 8px;
+  background: #fff;
+  bottom: -3px;
+  left: 50%;
+  transform: translate(-50%) rotate(45deg);
+  transition: all 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+.wrapper .icon:hover .tooltip {
+  top: -45px;
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.wrapper .icon:hover span,
+.wrapper .icon:hover .tooltip {
+  text-shadow: 0px -1px 0px rgba(0, 0, 0, 0.1);
+}
+
+.wrapper .facebook:hover,
+.wrapper .facebook:hover .tooltip,
+.wrapper .facebook:hover .tooltip::before {
+  background: #1877f2;
+  color: #fff;
+}
+
+.wrapper .twitter:hover,
+.wrapper .twitter:hover .tooltip,
+.wrapper .twitter:hover .tooltip::before {
+  background: #1da1f2;
+  color: #fff;
+}
+
+.wrapper .instagram:hover,
+.wrapper .instagram:hover .tooltip,
+.wrapper .instagram:hover .tooltip::before {
+  background: #e4405f;
+  color: #fff;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media screen and (max-width:450px) {
+   
+    .im{
+        width: 100px;
+        height: 50px;
+        margin-left: 0px;
+    }
+.cont>button{
+    width: 80px;
+    height: 40px;
+    padding: 0px;
+    border-radius: 0px;
+    font-size: 12px;
+}
+ .ch , .ci{
+    height: 400px;
+    width: 100%;
+  } 
+    .scroll{
+        width: 80%;
+        overflow-x: scroll;
+    }
+    .sitem{
+        width: 80%;
+    }
+.bor{
+border-top: 2px solid red;
+padding-top: 10px;
+}
+
+}
+@media screen and (max-width:350px) {
+   
+    .im{
+        width: 80px;
+        height: 50px;
+float: left;
+    }
+  .ch , .ci{
+    height: 400px;
+    width: 100%;
+  }  
+   .scroll{
+    width: 80%;
+    overflow-x: scroll;
+  }
+  
+  .sitem{
+    width: 80%;
+  }
+
+}
